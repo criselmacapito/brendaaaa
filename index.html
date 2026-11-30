@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Bren</title>
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background: #fbe3e8;
+            color: #5a1430;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        input {
+            display: block;
+            margin: 12px auto;
+            font-size: 20px;
+            padding: 10px;
+            border: 2px solid #e2365b;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        button {
+            margin-top: 16px;
+            font-size: 20px;
+            padding: 10px 24px;
+            border: 0;
+            border-radius: 10px;
+            background: #e2365b;
+            color: white;
+            cursor: pointer;
+        }
+
+        #mensaje {
+            font-size: 28px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Para ti, amor</h2>
+
+    <input type="text" id="palabra1" placeholder="apodo">
+    <input type="text" id="palabra2" placeholder="apellido de apodo">
+
+    <button id="boton">Ver mensaje</button>
+
+    <p id="mensaje"></p>
+
+    <script>
+        // 1. Guardamos en cajas los dos cuadros, el botón y el párrafo
+        const campo1 = document.getElementById("palabra1");
+        const campo2 = document.getElementById("palabra2");
+        const boton = document.getElementById("boton");
+        const mensaje = document.getElementById("mensaje");
+
+        // 2. Escuchamos el BOTÓN, y el evento es "click"
+        boton.addEventListener("click", function () {
+
+            // 3. if = "si...". Revisamos si escribió las palabras correctas
+            if (campo1.value === "pastelito" && campo2.value === "dulce") {
+                // Si las DOS son correctas, sale el mensaje bonito
+                mensaje.textContent = "¡Eres tú, mi pastelito dulce! Te amo ❤️";
+            } else {
+                // else = "si no...". Si alguna está mal, sale este
+                mensaje.textContent = "Mmm... esa no eres tú 😜 Inténtalo otra vez";
+            }
+
+        });
+    </script>
+
+</body>
+</html>
